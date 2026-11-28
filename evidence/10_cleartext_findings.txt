@@ -1,0 +1,3 @@
+08:44:28.225597 IP 192.168.65.129.52366 > 192.168.65.128.8080: Flags [P.], seq 1:174, ack 1, win 126, options [nop,nop,TS val 350550760 ecr 2481647610], length 173: HTTP: GET /index.html?user=labuser&password=LabPass123 HTTP/1.1
+........GET /index.html?user=labuser&password=LabPass123 HTTP/1.1
+Authorization: Basic bGFidXNlcjpMYWJQYXNzMTIz
