@@ -1,0 +1,2 @@
+# Command: sudo tcpdump -nn -A -r evidence/lab_tls.pcap | grep -aiE "GET|Authorization|password|labuser"   (expected: no matches)
+# Matches found: 0
