@@ -1,0 +1,10 @@
+# Nmap 7.98 scan initiated Thu Nov 26 13:05:43 2026 as: nmap -Pn -sV -p- -T4 --max-retries 1 -oN /home/oduwa/09_nmap_from_ubuntu_after.txt 192.168.65.128
+Nmap scan report for 192.168.65.128
+Host is up (0.0039s latency).
+Not shown: 65533 filtered tcp ports (no-response)
+PORT     STATE  SERVICE VERSION
+22/tcp   closed ssh
+8080/tcp open   http    SimpleHTTPServer 0.6 (Python 3.13.12)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Nov 26 13:07:19 2026 -- 1 IP address (1 host up) scanned in 95.82 seconds
